@@ -10,7 +10,7 @@ namespace Playground.Gameplay
         public Key pickupKey = Key.B;
         public Key dropKey = Key.B;
 
-        public float pickUpDistance = 2f; // An object need to closer than that distance to be picked up.
+        public float pickUpDistance = 2f; // An object needs to be closer than that distance to be picked up.
 
         private Transform carriedObject;
 

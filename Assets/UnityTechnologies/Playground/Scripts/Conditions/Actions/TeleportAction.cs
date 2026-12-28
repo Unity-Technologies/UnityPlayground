@@ -30,7 +30,7 @@ namespace Playground.Conditions.Actions
             }
 
 
-            //in case the object has physics, we can bring it to an halt
+            //in case the object has physics, we can bring it to a halt
             if (stopMovements
                 && rb2D != null)
             {

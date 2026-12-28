@@ -10,7 +10,7 @@ namespace Playground.Gameplay
         [Header("Object creation")]
 
         // The object to spawn
-        // WARNING: take if from the Project panel, NOT the Scene/Hierarchy!
+        // WARNING: take it from the Project panel, NOT the Scene/Hierarchy!
         public GameObject prefabToSpawn;
 
         [Header("Other options")]

@@ -9,13 +9,13 @@ namespace Playground.Attributes
         public bool destroyWhenActivated;
         public int healthChange = -1;
 
-        //This will create a dialog window asking for which dialog to add
+        //This will create a dialog window asking for which Collider2D to add
         private void Reset()
         {
             Utils.Collider2DDialogWindow(gameObject, true);
         }
 
-        // This function gets called everytime this object collides with another
+        // This function gets called every time this object collides with another
         private void OnCollisionEnter2D(Collision2D collisionData)
         {
             OnTriggerEnter2D(collisionData.collider);

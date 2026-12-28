@@ -8,7 +8,7 @@ namespace Playground.Movement
     [RequireComponent(typeof(Rigidbody2D))]
     public class AutoRotate : Physics2DObject
     {
-        // This is the force that rotate the object every frame
+        // This is the force that rotates the object every frame
         public float rotationSpeed = 5;
 
         // FixedUpdate is called once per frame

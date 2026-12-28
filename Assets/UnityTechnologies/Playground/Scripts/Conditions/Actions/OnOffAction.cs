@@ -10,7 +10,7 @@ namespace Playground.Conditions.Actions
         public bool justMakeInvisible;
 
 
-        // Changes the object state from active to inactive, and viceversa
+        // Changes the object state from active to inactive, and vice versa
         public override bool ExecuteAction(GameObject dataObject)
         {
             if (objectToAffect != null)

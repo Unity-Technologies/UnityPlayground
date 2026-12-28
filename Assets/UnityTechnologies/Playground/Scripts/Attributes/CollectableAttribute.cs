@@ -12,7 +12,7 @@ namespace Playground.Attributes
         private UIScript userInterface;
 
 
-        //This will create a dialog window asking for which dialog to add
+        //This will create a dialog window asking for which Collider2D to add
         private void Reset()
         {
             Utils.Collider2DDialogWindow(gameObject, true);
@@ -25,7 +25,7 @@ namespace Playground.Attributes
         }
 
 
-        // This function gets called everytime this object collides with another
+        // This function gets called every time this object collides with another
         private void OnTriggerEnter2D(Collider2D otherCollider)
         {
             string playerTag = otherCollider.gameObject.tag;

@@ -24,7 +24,7 @@ namespace Playground.Movement
         // FixedUpdate is called once per frame
         private void FixedUpdate()
         {
-            //do nothing if the target hasn't been assigned or it was detroyed for some reason
+            //do nothing if the target hasn't been assigned or it was destroyed for some reason
             if (target == null)
                 return;
 

@@ -8,7 +8,7 @@ namespace Playground.Conditions
     [RequireComponent(typeof(Collider2D))]
     public class ConditionCollision : ConditionBase
     {
-        //This will create a dialog window asking for which dialog to add
+        //This will create a dialog window asking for which Collider2D to add
         private void Reset()
         {
             Utils.Collider2DDialogWindow(gameObject);
