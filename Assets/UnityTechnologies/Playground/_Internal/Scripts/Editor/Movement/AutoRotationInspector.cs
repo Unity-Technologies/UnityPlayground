@@ -10,7 +10,7 @@ namespace Playground.Editor.Movement
     public class AutoRotateInspector : InspectorBase
     {
         private readonly string explanation = "The GameObject rotates automatically.";
-        private readonly string tip = "TIP: Use negative value to rotate in the other direction.";
+        private readonly string tip = "TIP: Use a negative value to rotate in the other direction.";
 
         public override void OnInspectorGUI()
         {

@@ -9,7 +9,7 @@ namespace Playground.Editor.UI
     public class DialogueSystemInspector : InspectorBase
     {
         private readonly string explanation =
-            "This script is responsible of creating dialogue balloons. Create dialogues by using DialogueBalloonAction in Conditions.";
+            "This script is responsible for creating dialogue balloons. Create dialogues by using DialogueBalloonAction in Conditions.";
 
         public override void OnInspectorGUI()
         {

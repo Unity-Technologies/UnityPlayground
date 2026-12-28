@@ -13,7 +13,7 @@ namespace Playground.Editor.Conditions.Actions
             "Use this script to restart the level, or load another one (load another Unity scene).";
 
         private readonly string sceneInfo =
-            "WARNING; To add a new level, save a Unity scene and then go to File > Build Settings... and add the scene to the list.";
+            "WARNING: To add a new level, save a Unity scene and then go to File > Build Settings... and add the scene to the list.";
 
         private readonly string sceneWarning =
             "WARNING: Make sure the scene is enabled in the Build Settings scenes list.";

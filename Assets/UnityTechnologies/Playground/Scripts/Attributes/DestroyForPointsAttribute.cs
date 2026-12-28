@@ -12,7 +12,7 @@ namespace Playground.Attributes
         private UIScript userInterface;
 
 
-        //This will create a dialog window asking for which dialog to add
+        //This will create a dialog window asking for which Collider2D to add
         private void Reset()
         {
             Utils.Collider2DDialogWindow(gameObject);
@@ -24,13 +24,13 @@ namespace Playground.Attributes
             userInterface = FindAnyObjectByType<UIScript>();
         }
 
-        //duplication of the following function to accomodate both trigger and non-trigger Colliders
+        //duplication of the following function to accommodate both trigger and non-trigger Colliders
         private void OnCollisionEnter2D(Collision2D collisionData)
         {
             OnTriggerEnter2D(collisionData.collider);
         }
 
-        // This function gets called everytime this object collides with another trigger
+        // This function gets called every time this object collides with another trigger
         private void OnTriggerEnter2D(Collider2D collisionData)
         {
             // is the other object a Bullet?

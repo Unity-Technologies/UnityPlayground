@@ -9,14 +9,14 @@ namespace Playground.Attributes
     public class ResourceAttribute : MonoBehaviour
     {
         public int
-            resourceIndex; //the "type of resource", this index point to the array in the centralised InventoryResources ScriptableObject
+            resourceIndex; //the "type of resource", this index points to the array in the centralised InventoryResources ScriptableObject
 
         public int amount = 1;
 
         private UIScript userInterface;
 
 
-        //This will create a dialog window asking for which dialog to add
+        //This will create a dialog window asking for which Collider2D to add
         private void Reset()
         {
             Utils.Collider2DDialogWindow(gameObject, true);

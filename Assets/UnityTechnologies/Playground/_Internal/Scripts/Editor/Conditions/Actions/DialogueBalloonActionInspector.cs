@@ -9,7 +9,7 @@ namespace Playground.Editor.Conditions.Actions
     [CustomEditor(typeof(DialogueBalloonAction))]
     public class DialogueBalloonActionInspector : InspectorBase
     {
-        private readonly string explanation = "Use this script to create a dialogue ballon on a character's head.";
+        private readonly string explanation = "Use this script to create a dialogue balloon on a character's head.";
 
         private readonly string tipMessage =
             "TIP: Connect another DialogueBalloonAction in the last slot to create a continuous conversation.";

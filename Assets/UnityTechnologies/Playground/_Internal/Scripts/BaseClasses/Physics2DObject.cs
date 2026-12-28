@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// All component that require physics inherit from this class, for easy access to the Rigidbody2D component
+// All components that require physics inherit from this class, for easy access to the Rigidbody2D component
 
 namespace Playground.BaseClasses
 {
